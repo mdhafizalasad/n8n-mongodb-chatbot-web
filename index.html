@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্রফেশনাল ওয়েবসাইট | AI চ্যাটবট সাপোর্ট</title>
+    <!-- Google Font (Hind Siliguri for Bangla) -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- n8n Chat Widget CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+
+    <style>
+        :root {
+            /* ওয়েবসাইট ও চ্যাটবটের কাস্টম থিম কালার */
+            --primary-color: #0f766e;
+            --primary-dark: #115e59;
+            --bg-light: #f8fafc;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+
+            /* n8n Chat Widget কাস্টম ভেরিয়েবল */
+            --chat--color-primary: #0f766e;
+            --chat--color-primary-shade-50: #0d9488;
+            --chat--color-primary-shade-100: #115e59;
+            --chat--color-secondary: #1e293b;
+            --chat--window--width: 380px;
+            --chat--window--height: 550px;
+            --chat--header--background: #0f766e;
+            --chat--header--color: #ffffff;
+            --chat--message--user--background: #0f766e;
+            --chat--message--user--color: #ffffff;
+            --chat--message--bot--background: #f1f5f9;
+            --chat--message--bot--color: #0f172a;
+            --chat--toggle--background: #0f766e;
+            --chat--toggle--hover--background: #115e59;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            background: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1.2rem;
+            color: var(--text-dark);
+        }
+
+        .hero h1 span {
+            color: var(--primary-color);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: #ffffff;
+            padding: 0.85rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--primary-dark);
+        }
+
+        /* Services Section */
+        .services {
+            max-width: 1200px;
+            margin: 2rem auto 5rem;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+            border: 1px solid #e2e8f0;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.75rem;
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+        }
+
+        
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">TechSol AI</a>
+            <ul class="nav-links">
+                <li><a href="#">হোম</a></li>
+                <li><a href="#services">সার্ভিসসমূহ</a></li>
+                <li><a href="#contact">যোগাযোগ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>আধুনিক <span>AI চ্যাটবট</span> সহ আপনার স্মার্ট ওয়েবসাইট</h1>
+        <p>n8n অটোমেশন এবং MongoDB মেমোরি ব্যবহার করে তৈরি আমাদের ২৪/৭ কাস্টমার সাপোর্ট চ্যাটবটের সাথে কথা বলুন। ডানদিকের নিচে থাকা চ্যাট আইকনে ক্লিক করুন।</p>
+        <a href="#services" class="btn">আমাদের সার্ভিস দেখুন</a>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="services">
+        <div class="card">
+            <h3>২৪/৭ লাইভ সাপোর্ট</h3>
+            <p>যেকোনো সময় আপনার প্রশ্নের তাৎক্ষণিক উত্তর পেতে আমাদের স্মার্ট AI চ্যাটবট সর্বদা প্রস্তুত।</p>
+        </div>
+        <div class="card">
+            <h3>MongoDB মেমোরি</h3>
+            <p>আমাদের চ্যাটবট আপনার আগের কথোপকথন মনে রাখতে পারে, ফলে অভিজ্ঞতা হয় আরও স্বাভাবিক ও প্রাসঙ্গিক।</p>
+        </div>
+        <div class="card">
+            <h3>দ্রুত অটোমেশন</h3>
+            <p>n8n ওয়ার্কফ্লোর মাধ্যমে সরাসরি ডাটাবেস ও এপিআই-এর সাথে যুক্ত হয়ে রিয়েল-টাইম তথ্য প্রদান করে।</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>&copy; ২০২৬ TechSol AI। সর্বস্বত্ব সংরক্ষিত।</p>
+    </footer>
+
+    <!-- n8n Chat Widget Script -->
+    <script type="module">
+        import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+        createChat({
+            // নিচে আপনার n8n 'When chat message received' নোডের Production URL বসান
+            webhookUrl: 'https://unusable-cried-contents.ngrok-free.dev/webhook/945330de-2610-4325-8818-1be2669856b6/chat',
+            mode: 'window',
+            showWelcomeScreen: false,
+            defaultLanguage: 'en',
+            initialMessages: [
+                'আসসালামু আলাইকুম! 👋',
+                'আমি আপনার AI অ্যাসিস্ট্যান্ট। আপনাকে আজ কীভাবে সাহায্য করতে পারি?'
+            ],
+            i18n: {
+                en: {
+                    title: 'সাপোর্ট অ্যাসিস্ট্যান্ট',
+                    subtitle: 'সর্বদা আপনার সেবায় নিয়োজিত',
+                    footer: '',
+                    getStarted: 'নতুন চ্যাট শুরু করুন',
+                    inputPlaceholder: 'আপনার প্রশ্ন এখানে লিখুন...',
+                },
+            },
+        });
+    </script>
+
+</body>
+</html>
